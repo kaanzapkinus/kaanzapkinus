@@ -8,8 +8,6 @@ Most of my work is in private repositories, so this page is the best place to se
 
 [Companion](https://companionfordrivers.tech) is a surge map for ride-hailing drivers in Wrocław. It shows the live map, the recorded history, a forecast for the next hours, and arrivals at the airport and the main station. It is an independent web app with a Telegram bot, built with Node.js and running on a small ARM Linux server.
 
-<a href="https://companionfordrivers.tech"><img src="companion-history.webp" width="320" alt="History screen of Companion: a map of Wrocław with coloured surge zones, and a chart of the multiplier through the day"></a>
-
 **Where it is now (December 2026)**
 
 - Live as a closed beta. Drivers apply on Telegram and I review each application.
@@ -26,14 +24,14 @@ Two Mac minis on a private network. One runs most of the services, the other run
 |---|---|
 | Hub | Finds running services by itself, watches them, sends alerts and keeps shared files. Its assistant can prepare an action, but I have to approve it. |
 | Homelab app | The same hub as a SwiftUI app for Mac and iPhone, with Mac widgets and remote desktop. |
-| Evrak | Reads Polish letters and invoices with a local model, explains them in Turkish and reminds me of deadlines. Dates and amounts are read by code, never written by the model. |
-| Avcı | Watches second-hand listings, scores them with fixed rules and drafts messages in Polish. Nothing is sent without my approval. |
-| Gece | A notebook for ideas. Coding agents work on them at night and I read the report in the morning. |
-| Oyun | Installs, runs and backs up game servers in containers, using community recipes from Pterodactyl. |
-| Yayın | A room where friends can open OBS in the browser and go live. It runs in its own virtual machine, cut off from my home network. |
-| Medya, Posta, Terminal | My media library with FFmpeg streaming, all my mailboxes in one place (built on [Gofer](https://github.com/cristianadrielbraun/gofer)), and both Macs' terminals on one screen. |
+| Paperwork | Reads Polish letters and invoices with a local model, explains them in Turkish and reminds me of deadlines. Dates and amounts are read by code, never written by the model. |
+| Deal Hunter | Watches second-hand listings, scores them with fixed rules and drafts messages in Polish. Nothing is sent without my approval. |
+| Night Shift | A notebook for ideas. Coding agents work on them at night and I read the report in the morning. |
+| Game Servers | Installs, runs and backs up game servers in containers, using community recipes from Pterodactyl. |
+| Studio | A room where friends can open OBS in the browser and go live. It runs in its own virtual machine, cut off from my home network. |
+| Media, Mail, Terminal | My media library with FFmpeg streaming, all my mailboxes in one place (built on [Gofer](https://github.com/cristianadrielbraun/gofer)), and both Macs' terminals on one screen. |
 
-Backups are encrypted and run every night. The newest pieces are only days old, so some of them still need testing on real devices. Right now I'm working on Konsol, which manages files and save backups on my Switch and PS5.
+Backups are encrypted and run every night. The newest pieces are only days old, so some of them still need testing on real devices. Right now I'm working on Console, which manages files and save backups on my Switch and PS5.
 
 ## Open source
 
@@ -58,4 +56,4 @@ I speak Turkish and English.
 
 [companionfordrivers.tech](https://companionfordrivers.tech) · [LinkedIn](https://www.linkedin.com/in/kaanyazicioglu/) · [contact@kaanyazicioglu.com](mailto:contact@kaanyazicioglu.com)
 
-<sub>Last updated on 27 December 2026. Map data in the screenshot © OpenStreetMap contributors.</sub>
+<sub>Last updated on 27 December 2026.</sub>
